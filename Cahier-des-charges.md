@@ -24,8 +24,9 @@ Créer une application de mémorisation et de révision ludique, simple et acces
 
 L’application devra permettre à l’utilisateur :
 * Centralisation et organisation
- - Créer, modifier et classer ses fiches de révision dans un espace unique et structuré.
-
+-
+Créer, modifier et classer ses fiches de révision dans un espace unique et structuré.
+-
 ** Ajouter différents types de contenu : texte, image, son, voire citation inspirante.
 
 * Révision intelligente
