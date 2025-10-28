@@ -14,55 +14,44 @@ Du a la complexité et non-organisation de ses notes éparses, Jean exprime le b
 
 Cet outil doit rester accessible hors ligne, avec une interface intuitive et apaisante, évitant les distractions ou les fonctionnalités superflues. L’objectif est de créer un véritable “jardin de connaissances” numérique : un espace personnel où Jean peut cultiver, entretenir et faire grandir sa mémoire, tout en retrouvant le plaisir d’apprendre. 
 
-## 2.Objectif du projet
+## 2. Objectifs du projet
 
-### 2.1Objectif principal
-
+### 2.1 Objectif principal
 Créer une application de mémorisation et de révision ludique, simple et accessible, permettant à l’utilisateur de centraliser, réviser et enrichir ses connaissances de manière agréable et motivante, tout en suivant sa progression au fil du temps.
 
 ### 2.2 Objectifs fonctionnels
-
 L’application devra permettre à l’utilisateur :
-* Centralisation et organisation
--
-Créer, modifier et classer ses fiches de révision dans un espace unique et structuré.
--
-** Ajouter différents types de contenu : texte, image, son, voire citation inspirante.
 
-* Révision intelligente
-
-** Revoir les fiches selon un système de révision espacée (espacement des rappels adapté au rythme de mémorisation).
-
-** Recevoir des suggestions automatiques de fiches à réviser “au bon moment”.
-
-* Suivi et motivation
-
-** Visualiser sa progression (tableau de bord, statistiques, niveaux, etc.).
-** Recevoir des encouragements ou défis quotidiens pour maintenir la motivation.
-** Débloquer des récompenses symboliques (“trésor de savoir”, citations, anecdotes…).
+- **Centralisation et organisation**
+  - Créer, modifier et classer ses fiches de révision dans un espace unique et structuré.
+  - Ajouter différents types de contenu : texte, image, son, voire citation inspirante.
+  
+- **Révision intelligente**
+  - Revoir les fiches selon un système de révision espacée (espacement des rappels adapté au rythme de mémorisation).
+  - Recevoir des suggestions automatiques de fiches à réviser “au bon moment”.
+  
+- **Suivi et motivation**
+  - Visualiser sa progression (tableau de bord, statistiques, niveaux, etc.).
+  - Recevoir des encouragements ou défis quotidiens pour maintenir la motivation.
+  - Débloquer des récompenses symboliques (“trésor de savoir”, citations, anecdotes…).
 
 ### 2.3 Objectifs non fonctionnels
+L’application devra également :
 
-L'application devra également
-* Simplicité et ergonomie
+- **Simplicité et ergonomie**
+  - Offrir une interface intuitive, claire et agréable, utilisable sans apprentissage préalable.
+  - Favoriser une expérience fluide, sans surcharge visuelle ni distraction.
 
-** Offrir une interface intuitive, claire et agréable, utilisable sans apprentissage préalable.
-** Favoriser une expérience fluide, sans surcharge visuelle ni distraction.
+- **Accessibilité**
+  - Être utilisable hors ligne, sans dépendance constante à une connexion Internet.
+  - Être légère et compatible avec différents supports (ordinateur, tablette, smartphone).
 
-* Accessibilité
+- **Esthétique et ambiance**
+  - Adopter une palette de couleurs douces et apaisantes.
+  - Intégrer des micro-interactions motivantes (sons, animations, encouragements).
 
-** Être utilisable hors ligne, sans dépendance constante à une connexion Internet.
-** Être légère et compatible avec différents supports (ordinateur, tablette, smartphone).
-
-* Esthétique et ambiance
-
-** Adopter une palette de couleurs douces et apaisantes.
-** Intégrer des micro-interactions motivantes (sons, animations, encouragements).
-
-* Évolutivité
-
-** Permettre d’ajouter facilement de nouvelles fiches, thèmes ou fonctionnalités futures sans refonte complète.
+- **Évolutivité**
+  - Permettre d’ajouter facilement de nouvelles fiches, thèmes ou fonctionnalités futures sans refonte complète.
 
 ### 2.4 Objectif global
-
-Offrir à Jean un “compagnon d’apprentissage” personnel et bienveillant, qui transforme la révision en une activité plaisante, personnalisée et durable, favorisant la curiosité et la constance dans l’apprentissage.
+Offrir à Jean un **“compagnon d’apprentissage” personnel et bienveillant**, qui transforme la révision en une activité plaisante, personnalisée et durable, favorisant la curiosité et la constance dans l’apprentissage.
