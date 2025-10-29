@@ -107,7 +107,3 @@ Les limites principales sont les suivantes :
 - Les fonctionnalités d’export, de sauvegarde externe ou de partage ne sont pas prévues dans cette version.  
 - L’application sera conçue pour un usage **monoutilisateur**, local et hors ligne.
 
-### 3.4 Synthèse
-L’application se définit donc comme un **outil personnel de mémorisation et de révision**, simple, autonome et agréable à utiliser.  
-Elle privilégie la clarté, la sobriété et la motivation, au service du plaisir d’apprendre.
-
