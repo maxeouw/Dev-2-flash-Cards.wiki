@@ -79,8 +79,6 @@ L’application inclura les fonctionnalités essentielles suivantes :
   - Intégration d’éléments de progression et de motivation douce (ex. défis, citations, encouragements, tableau de progression).
   - Maintien d’une ambiance positive et plaisante, encourageant la régularité.
 
----
-
 ### 3.2 Périmètre exclu (hors du projet)
 Certaines fonctionnalités ou aspects sont volontairement exclus du périmètre de ce projet afin de préserver la simplicité, la légèreté et l’autonomie de l’application :
 
@@ -99,8 +97,6 @@ Certaines fonctionnalités ou aspects sont volontairement exclus du périmètre 
   - Pas de messagerie, de partage de fiches, ni d’espace communautaire.
   - L’expérience reste strictement personnelle et individuelle.
 
----
-
 ### 3.3 Limites du projet
 Le projet se concentre sur la création et la révision de fiches de connaissances personnelles.  
 Il ne vise pas à devenir une plateforme complète d’apprentissage ou de gestion de contenu.  
@@ -110,8 +106,6 @@ Les limites principales sont les suivantes :
 - L’utilisateur reste responsable de la création de ses propres fiches et de leur contenu.  
 - Les fonctionnalités d’export, de sauvegarde externe ou de partage ne sont pas prévues dans cette version.  
 - L’application sera conçue pour un usage **monoutilisateur**, local et hors ligne.
-
----
 
 ### 3.4 Synthèse
 L’application se définit donc comme un **outil personnel de mémorisation et de révision**, simple, autonome et agréable à utiliser.  
