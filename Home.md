@@ -12,13 +12,23 @@ Décrire brièvement le but du projet, son contexte et ses objectifs.
 
 ## 3. Cahier des charges
 
-### 3.1 Fonctionnalités principales
-- Fonction 1
-- Fonction 2
+#### Fonctionnalités principales  
 
-### 3.2 Fonctionnalités secondaires
-- Fonction 3 (optionnelle)
+* Créer une liste de questions  
+* Ajouter/supprimer des questions à une liste  
+* Réviser une liste de manière interactive
+* Afficher des statistiques
+* Avoir un algorithme de répétition espacée pour optimiser la mémorisation 
+* Possibilité d'ajouter un support multimédia pour les cartes  
 
+
+#### Fonctionnalités secondaires  
+
+* Personnaliser l'apparence des cartes  
+* Notifications de rappel pour réviser  
+* Différentes manières de réviser (qcm,...) 
+* Mode sombre  
+ 
 ## 4. Contraintes techniques
 - Langage : Python 3.x
 - Librairies imposées : ...
