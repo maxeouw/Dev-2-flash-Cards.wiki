@@ -7,7 +7,7 @@ Décrire brièvement le but du projet, son contexte et ses objectifs.
 * Eloin Bastien -développeur
 * Gay Edward -développeur
 * Gérard Liam -développeur
-* Denis   -développeur
+* Sabaceag Denis   -développeur
 
 
 ## 3. Cahier des charges
