@@ -1,16 +1,16 @@
 # Cahier des charges du projet flash-card
 
-## 1.Contexte et définission du probléme
+## 1.Contexte et définition du problème
 
-Jean-Révise Mémorator est un pationné de savoir et un éternel curieux. Son quotidien est rythmé par la découverte et l'apprentissage de nouvelles connaissances. Cependant cette soif d'apprentissage s'accompagne d'une difficulté bien concréte: l'organisation et la mémorisation de ses nombreuses notes.
+Jean-Révise Mémorator est un passionné de savoir et un éternel curieux. Son quotidien est rythmé par la découverte et l'apprentissage de nouvelles connaissances. Cependant cette soif d'apprentissage s'accompagne d'une difficulté bien concrète: l'organisation et la mémorisation de ses nombreuses notes.
 
-Du a la complexité et non-organisation de ses notes éparses, Jean exprime le besoin d'un outil simple et ludique qui lui permette:
+Du a la complexité et non-organisation de ses notes, Jean-Révise exprime le besoin d'un outil simple et ludique qui lui permette:
 
 * de centraliser ses fiches de connaissances dans un espace unique et bien organisé;
 
-* de revoir ces informations à son propre rythme, de maniére agréable et motivante;
+* de revoir ces informations à son propre rythme, de manière agréable et motivante;
 
-* de suivre ses progrés dans le temps, sans contrainte ni complexité technique.
+* de suivre ses progrès dans le temps, sans contraintes ni complexités techniques.
 
 Cet outil doit rester accessible hors ligne, avec une interface intuitive et apaisante, évitant les distractions ou les fonctionnalités superflues. L’objectif est de créer un véritable “jardin de connaissances” numérique : un espace personnel où Jean peut cultiver, entretenir et faire grandir sa mémoire, tout en retrouvant le plaisir d’apprendre. 
 
@@ -105,5 +105,5 @@ Les limites principales sont les suivantes :
 - L’application n’intègre pas de dictionnaire, moteur de recherche avancé ou encyclopédie interne.  
 - L’utilisateur reste responsable de la création de ses propres fiches et de leur contenu.  
 - Les fonctionnalités d’export, de sauvegarde externe ou de partage ne sont pas prévues dans cette version.  
-- L’application sera conçue pour un usage **monoutilisateur**, local et hors ligne.
+- L’application sera conçue pour un usage **mono-utilisateur**, local et hors ligne.
 
