@@ -132,8 +132,38 @@ Si pertinent, des maquettes peuvent aider.
 
 ## 5. Contraintes techniques et autres
 
-Spécifier le langage (ex. Python ≥ 3.10), les outils imposés, les performances attendues,  
-et les contraintes de temps, budget ou maintenance.
+### 5.1 Langage et environnement
+* Développement en Python ≥ 3.10.
+*Interface : Tkinter + ttk.
+*Compatibilité : Windows, macOS, Linux.
+
+### 5.2 Outils et dépendances
+
+* Priorité à la Python Standard Library.
+* Peut incorporer des dépendences externes
+* Architecture recommandée : MVC simplifié (views/, models/, controllers/).
+
+### 5.3 Performances
+
+* Interface fluide, temps de réponse < 100 ms pour interactions courantes.
+* Capable de gérer ≥ 1000 fiches sans ralentissement notable.
+* Opérations CRUD instantanées (pas de blocage UI).
+
+### 5.4 Qualité et maintenance
+
+*Code conforme PEP8, lisible et commenté.
+*Vues modulaires, découplées de la logique métier.
+*Projet maintenable par un autre développeur sans briefing oral.
+
+### Budget
+
+* Budget minimal: aucun service payant.
+
+### 5.7 Autres exigences
+
+* Fonctionnement hors ligne (offline).
+* Empaquetable via PyInstaller ou équivalent.
+* UI sobre, cohérente et lisible (palette douce).
 
 ## 6. Données, stockage et intégration
 
