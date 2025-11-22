@@ -18,7 +18,7 @@ Décrire brièvement le but du projet, son contexte et ses objectifs.
 * Ajouter/supprimer des questions à une liste  
 * Réviser une liste de manière interactive
 * Afficher des statistiques
-* Avoir un algorithme de répétition espacée pour optimiser la mémorisation 
+* Avoir un algorithme de répétition espacée pour optimiser la mémorisation ainsi qu'un algorithme qui permet d'avoir plus souvent les cartes que l'on ne connait pas.
 * Possibilité d'ajouter un support multimédia pour les cartes  
 
 
