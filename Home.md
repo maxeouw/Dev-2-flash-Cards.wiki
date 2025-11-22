@@ -51,4 +51,7 @@ Préciser le type de données utilisées, leur format, des exemples.
 Référencer les liens, docs, tutos utiles.
 
 ## 10. Annexes
-Ajouter des captures d’écrans, diagrammes, fichiers complémentaires.
+
+### Diagramme UML
+
+<img width="316" height="506" alt="image" src="https://github.com/user-attachments/assets/a46f1d2c-065b-4cf6-bddd-0e1dec804da1" />
