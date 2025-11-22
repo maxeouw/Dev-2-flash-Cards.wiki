@@ -30,8 +30,7 @@ Décrire brièvement le but du projet, son contexte et ses objectifs.
 * Mode sombre  
  
 ## 4. Contraintes techniques
-- Langage : Python 3.x
-- Librairies imposées : ...
+
 
 ## 5. Schéma/Architecture
 Ajouter ici des diagrammes, schémas ou explications de l’architecture.
