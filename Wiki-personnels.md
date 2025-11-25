@@ -25,3 +25,25 @@ jean_memorator/
 
 ```
 
+## GUI de base (MVP)
+
+<img width="1194" height="766" alt="image" src="https://github.com/user-attachments/assets/2e20276c-5e19-4405-adac-0217c8748375" />
+ 
+## Ajout de fiches et stockage par session (MVP)
+
+<img width="1158" height="658" alt="image" src="https://github.com/user-attachments/assets/c0981c10-9caf-4bc4-bec6-5682d0b3c4b7" />
+
+Et affichage en console de l'ajout:
+
+<img width="686" height="184" alt="image" src="https://github.com/user-attachments/assets/4ef95066-b060-4159-9d2d-60c240a142fd" />
+
+## Révision de base en console (MVP)
+
+Bouton de lancement de la révision (gui):
+
+<img width="536" height="390" alt="image" src="https://github.com/user-attachments/assets/da13174a-e095-4bb2-af11-c67c8ae2766b" />
+
+Révision en console:
+
+<img width="628" height="826" alt="image" src="https://github.com/user-attachments/assets/d536c206-701d-46a0-b8b1-ee64cf011a92" />
+
