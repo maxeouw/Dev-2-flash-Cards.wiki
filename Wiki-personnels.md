@@ -50,3 +50,5 @@ Révision en console:
 # Denis
 
 ## Implementation du systéme de révision espacée
+
+Création de la classe spacedRepetitionEngine
