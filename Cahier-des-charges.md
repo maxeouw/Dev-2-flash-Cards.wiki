@@ -119,8 +119,9 @@ Si pertinent, des maquettes peuvent aider.
 * Ajouter/supprimer des questions à une liste  
 * Réviser une liste de manière interactive
 * Afficher des statistiques
-* Avoir un algorithme de répétition espacée pour optimiser la mémorisation 
-* Possibilité d'ajouter un support multimédia pour les cartes  
+* Avoir un algorithme de répétition espacée (identification des cartes non mémorisées) 
+* Possibilité d'ajouter un support multimédia pour les cartes 
+* Avoir un historique de révision des cartes  
 
 
 **Fonctionnalités secondaires**
@@ -132,42 +133,17 @@ Si pertinent, des maquettes peuvent aider.
 
 ## 5. Contraintes techniques et autres
 
-### 5.1 Langage et environnement
-* Développement en Python ≥ 3.10.
-*Interface : Tkinter + ttk.
-*Compatibilité : Windows, macOS, Linux.
-
-### 5.2 Outils et dépendances
-
-* Priorité à la Python Standard Library.
-* Peut incorporer des dépendences externes
-* Architecture recommandée : MVC simplifié (views/, models/, controllers/).
-
-### 5.3 Performances
-
-* Interface fluide, temps de réponse < 100 ms pour interactions courantes.
-* Capable de gérer ≥ 1000 fiches sans ralentissement notable.
-* Opérations CRUD instantanées (pas de blocage UI).
-
-### 5.4 Qualité et maintenance
-
-*Code conforme PEP8, lisible et commenté.
-*Vues modulaires, découplées de la logique métier.
-*Projet maintenable par un autre développeur sans briefing oral.
-
 ### Budget
 
-* Budget minimal: aucun service payant.
+* Budget global: 1000€ pour le MVP, 2500€ pour le projet fini.
+* Budget d'hébergement nul: projet local, stocké sur l'appareil
+* Période de développement : entre 105 et 125 heures
+* Cout de mises a jour réduit: projet en local, peu de maintenance requise, mises a jour sur demande du client avec prix à évaluer en fonction de la tâche demandée
 
-### 5.7 Autres exigences
-
-* Fonctionnement hors ligne (offline).
-* Empaquetable via PyInstaller ou équivalent.
-* UI sobre, cohérente et lisible (palette douce).
 
 ## 6. Données, stockage et intégration
 
-Décrire les types de données, formats (CSV, JSON, base de données) et éventuelles intégrations externes.
+Projet stocké en local afin de garantir son utilisation hors-ligne, données stockées sous format JSON.
 
 ## 7. Livrables et échéances
 
@@ -175,15 +151,10 @@ Lister les livrables attendus (code, documentation, rapport, démo) et les jalon
 
 ## 8. Critères de validation / acceptation
 
-Préciser les critères permettant de juger le projet terminé et conforme.  
-Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoins.
+MVP : 
+* l'utilisateur a la possibilité de créer/supprimer/modifier des listes de questions
+* Il peut également les réviser
+* L'utilisateur peut également accéder à ses statistiques de révisions
 
-## 9. Ressources et responsabilités
-
-Indiquer qui fait quoi, quels outils sont utilisés et les ressources disponibles (temps, matériel, etc.).
-
-## 10. Annexes
-
-Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.
 
 
