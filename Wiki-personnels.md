@@ -57,3 +57,4 @@ Création de la classe spacedRepetitionEngine
 
 Implémentation du système de création de fiches de base
 
+<img width="1323" height="180" alt="image" src="https://github.com/user-attachments/assets/492caff9-e839-4687-b1a7-667dcca9c924" />
