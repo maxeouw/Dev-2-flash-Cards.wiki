@@ -54,79 +54,73 @@ L’application devra également :
   - Permettre d’ajouter facilement de nouvelles fiches, thèmes ou fonctionnalités futures sans refonte complète.
 
 
-## 3.Perimetres et limites
+## 3. Périmètre et limites du projet
 
-### 3.1 Périmètre fonctionnel (inclus dans le projet)
-Le projet a pour objectif de proposer une application simple, locale et ludique centrée sur la création et la révision de fiches de connaissances.  
-L’application inclura les fonctionnalités essentielles suivantes :
+### 3.1 Limites techniques
+- **Pas de synchronisation cloud** : Toutes les données restent locales
+- **Mono-utilisateur** : Un seul profil par installation
+- **Pas d'export/import** : Les données ne peuvent pas être transférées entre appareils
+- **Formats multimédias limités** : Support uniquement des formats standards (JPG, PNG, MP3)
 
-- **Création de fiches de révision**
-  - Possibilité de créer, modifier et supprimer des fiches librement.
-  - Ajout d’éléments multimédias : images, sons ou courts extraits audio.
-  - Organisation des fiches dans un espace clair et structuré, favorisant la sérénité et la simplicité.
+### 3.2 Limites fonctionnelles
+- **Pas de fonctionnalités collaboratives** : Aucun partage de listes entre utilisateurs
+- **Pas de contenu préchargé** : L'utilisateur crée 100% de son contenu
+- **Pas d'intégration externe** : Aucune connexion à des API tierces (dictionnaires, traducteurs, etc.)
+- **Pas de gamification avancée** : Système de motivation simple, sans classements ou compétitions
 
-- **Révision intelligente**
-  - Mise en place d’un système de révision espacée permettant de revoir les fiches “au bon moment”.
-  - Rappels automatiques internes à l’application, sans dépendance à un serveur externe.
-
-- **Interface claire et apaisante**
-  - Navigation intuitive : l’utilisateur doit comprendre instantanément comment utiliser les principales fonctions.
-  - Interface épurée, inspirée d’un “bureau bien rangé”.
-
-- **Aspect ludique et motivation**
-  - Intégration d’éléments de progression et de motivation douce (ex. défis, citations, encouragements, tableau de progression).
-  - Maintien d’une ambiance positive et plaisante, encourageant la régularité.
-
-### 3.2 Périmètre exclu (hors du projet)
-Certaines fonctionnalités ou aspects sont volontairement exclus du périmètre de ce projet afin de préserver la simplicité, la légèreté et l’autonomie de l’application :
-
-- **Pas de connexion Internet ni de cloud**
-  - Aucune synchronisation en ligne, ni création de compte, ni stockage externe.
-  - Toutes les données sont enregistrées localement sur l’ordinateur de l’utilisateur.
-
-- **Pas de complexité technique**
-  - Absence de menus avancés, de réglages multiples ou de fonctionnalités difficiles à comprendre.
-  - L’application doit rester immédiatement utilisable sans tutoriel.
-
-- **Pas de distractions**
-  - Aucune publicité, notification intrusive ou fonctionnalité extérieure à l’apprentissage.
-
-- **Pas de fonctionnalités sociales ou collaboratives**
-  - Pas de messagerie, de partage de fiches, ni d’espace communautaire.
-  - L’expérience reste strictement personnelle et individuelle.
-
-### 3.3 Limites du projet
-Le projet se concentre sur la création et la révision de fiches de connaissances personnelles.  
-Il ne vise pas à devenir une plateforme complète d’apprentissage ou de gestion de contenu.  
-Les limites principales sont les suivantes :
-
-- L’application n’intègre pas de dictionnaire, moteur de recherche avancé ou encyclopédie interne.  
-- L’utilisateur reste responsable de la création de ses propres fiches et de leur contenu.  
-- Les fonctionnalités d’export, de sauvegarde externe ou de partage ne sont pas prévues dans cette version.  
-- L’application sera conçue pour un usage **mono-utilisateur**, local et hors ligne.
+### 3.3 Évolutions futures possibles (hors V1)
+- Export/import de listes au format standard
+- Synchronisation optionnelle via fichier local
+- Templates de fiches prédéfinies
+- Plugins pour formats multimédias supplémentaires
 
 ## 4. Fonctionnalités attendues
 
-Lister les fonctions principales (obligatoires) et secondaires (optionnelles).  
-Pour chaque fonction, décrire brièvement l'utilisateur concerné et le résultat attendu.  
-Si pertinent, des maquettes peuvent aider.
+### 4.1 Fonctionnalités principales (MVP)
 
-**Fonctionnalités principales**  
+#### Gestion des listes et des cartes
+- **Créer/modifier/supprimer des listes thématiques**  
+  L'utilisateur peut organiser ses fiches par thème (ex: "Admin", "Dev2"). Chaque liste peut être renommée, dupliquée ou supprimée à tout moment.
 
-* Créer une liste de questions  
-* Ajouter/supprimer des questions à une liste  
-* Réviser une liste de manière interactive
-* Afficher des statistiques
-* Avoir un algorithme de répétition espacée (identification des cartes non mémorisées) 
-* Possibilité d'ajouter un support multimédia pour les cartes 
-* Avoir un historique de révision des cartes  
+- **Ajouter/modifier/supprimer des cartes dans une liste**  
+  Chaque carte contient une question (recto) et une réponse (verso). L'utilisateur peut éditer le contenu à tout moment et supprimer les cartes obsolètes.
 
+- **Supports multimédias pour les cartes**  
+  Possibilité d'enrichir les cartes avec des images (pour les cartes visuelles) ou des fichiers audio courts (prononciation, ambiance sonore). Formats acceptés : JPG, PNG, MP3.
 
-**Fonctionnalités secondaires**
-* Personnaliser l'apparence des cartes  
-* Notifications de rappel pour réviser  
-* Différentes manières de réviser (qcm,...) 
-* Mode sombre  
+#### Système de révision
+- **Mode révision interactive**  
+  L'utilisateur lance une session de révision pour une liste donnée. Les cartes s'affichent une par une (question → réponse après validation). Interface type "flip card" avec animations douces.
+
+- **Algorithme de répétition espacée**  
+  Le système identifie automatiquement les cartes mal mémorisées et ajuste la fréquence de révision. Les cartes maîtrisées apparaissent moins souvent, les cartes difficiles reviennent plus fréquemment.
+
+#### Suivi et motivation
+- **Tableau de statistiques**  
+  Visualisation de la progression : nombre de cartes révisées, taux de réussite, séries de jours consécutifs, graphiques d'évolution. Interface type "dashboard" épuré.
+
+- **Historique de révision**  
+  Journal chronologique des sessions passées avec détails : date, liste révisée, nombre de cartes, temps passé, score obtenu. Permet de retracer son parcours d'apprentissage.
+
+### 4.2 Fonctionnalités secondaires (V2 - optionnelles)
+
+- **Personnalisation visuelle des cartes**  
+  Choix de couleurs, polices et mises en page pour différencier visuellement les listes (ex: fond bleu pour l'anglais, vert pour les sciences).
+
+- **Notifications de rappel intégrées**  
+  Rappels discrets dans l'application suggérant de réviser lorsque des cartes arrivent à échéance. Pas de notifications système intrusives.
+
+- **Modes de révision alternatifs**  
+  - **QCM** : Plusieurs choix de réponses générés automatiquement
+  - **Mode écriture** : L'utilisateur tape sa réponse avant de voir la correction
+  - **Mode inversé** : Affichage de la réponse, recherche de la question
+
+- **Thème sombre**  
+  Interface alternative avec palette de couleurs adaptée aux environnements faiblement éclairés, réduisant la fatigue visuelle lors de sessions nocturnes.
+
+- **Citations et encouragements contextuels**  
+  Messages motivants affichés en fin de session ou lors de jalons (ex: "10 jours consécutifs !"). Citations inspirantes sur l'apprentissage intégrées à l'interface.
+
  
 
 ## 5. Contraintes techniques et autres
