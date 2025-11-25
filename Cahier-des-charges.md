@@ -68,7 +68,7 @@ L’application devra également :
 - **Pas d'intégration externe** : Aucune connexion à des API tierces (dictionnaires, traducteurs, etc.)
 - **Pas de gamification avancée** : Système de motivation simple, sans classements ou compétitions
 
-### 3.3 Évolutions futures possibles (hors V1)
+### 3.3 Évolutions futures possibles
 - Export/import de listes au format standard
 - Synchronisation optionnelle via fichier local
 - Templates de fiches prédéfinies
@@ -102,7 +102,7 @@ L’application devra également :
 - **Historique de révision**  
   Journal chronologique des sessions passées avec détails : date, liste révisée, nombre de cartes, temps passé, score obtenu. Permet de retracer son parcours d'apprentissage.
 
-### 4.2 Fonctionnalités secondaires (V2 - optionnelles)
+### 4.2 Fonctionnalités secondaires 
 
 - **Personnalisation visuelle des cartes**  
   Choix de couleurs, polices et mises en page pour différencier visuellement les listes (ex: fond bleu pour l'anglais, vert pour les sciences).
