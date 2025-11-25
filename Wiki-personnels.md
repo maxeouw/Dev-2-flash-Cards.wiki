@@ -78,3 +78,7 @@ Utilisation de l'algorithme SM-2 (Anki, SuperMemo)
 Ce système basique qui a été amélioré depuis permettait de créer/modifier/supprimer une fiche. Ce nouveau système permettait également que l'onglet de modification des fiches s'affiche sur l'onglet déja ouvert et n'en crée pas un nouveau.
 
 J'ai également travaillé à améliorer le cahier des charges suites aux remarques et recommandations du professeur.
+
+# Bastien
+
+# Implémentation de base du système de stockage 
