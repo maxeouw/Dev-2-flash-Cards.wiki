@@ -52,3 +52,8 @@ Révision en console:
 ## Implementation du systéme de révision espacée
 
 Création de la classe spacedRepetitionEngine
+
+#Liam
+
+Implémentation du système de création de fiches de base
+
