@@ -82,3 +82,4 @@ J'ai également travaillé à améliorer le cahier des charges suites aux remarq
 # Bastien
 
 # Implémentation de base du système de stockage 
+Création de la base de donnée avec la table "fiche"  et avec les colones utilisée en python 
