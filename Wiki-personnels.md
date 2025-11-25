@@ -65,7 +65,7 @@ Contenu de la classe:
 
 5. Planification de la prochaine révision
 
-Utilisation de l'algorithme SM-2 pour (Anki, SuperMemo)
+Utilisation de l'algorithme SM-2 (Anki, SuperMemo)
 
 ## A venir: amélioration de l'interface ergonomique
 
