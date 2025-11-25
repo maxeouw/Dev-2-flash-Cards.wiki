@@ -1,6 +1,6 @@
 # Edward
 
-## Layout de base de l'application (Conception/analyse)
+## Réalisation du layout de base de l'application (Conception/analyse)
 
 ```bash
 jean_memorator/
