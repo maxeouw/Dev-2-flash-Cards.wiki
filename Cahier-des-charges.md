@@ -19,7 +19,7 @@ Cet outil doit rester accessible hors ligne, avec une interface intuitive et apa
 ### 2.1 Objectif principal
 Créer une application de mémorisation et de révision ludique, simple et accessible, permettant à l’utilisateur de centraliser, réviser et enrichir ses connaissances de manière agréable et motivante, tout en suivant sa progression au fil du temps.
 
-### 2.2 Objectifs fonctionnels
+
 L’application devra permettre à l’utilisateur :
 
 - **Centralisation et organisation**
@@ -35,7 +35,7 @@ L’application devra permettre à l’utilisateur :
   - Recevoir des encouragements ou défis quotidiens pour maintenir la motivation.
   - Débloquer des récompenses symboliques (“trésor de savoir”, citations, anecdotes…).
 
-### 2.3 Objectifs non fonctionnels
+
 L’application devra également :
 
 - **Simplicité et ergonomie**
@@ -53,8 +53,6 @@ L’application devra également :
 - **Évolutivité**
   - Permettre d’ajouter facilement de nouvelles fiches, thèmes ou fonctionnalités futures sans refonte complète.
 
-### 2.4 Objectif global
-Offrir à Jean un **“compagnon d’apprentissage” personnel et bienveillant**, qui transforme la révision en une activité plaisante, personnalisée et durable, favorisant la curiosité et la constance dans l’apprentissage.
 
 ## 3.Perimetres et limites
 
