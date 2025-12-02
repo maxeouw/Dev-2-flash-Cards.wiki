@@ -81,5 +81,8 @@ J'ai également travaillé à améliorer le cahier des charges suites aux remarq
 
 # Bastien
 
-# Implémentation de base du système de stockage 
-Création de la base de donnée avec la table "fiche"  et avec les colones utilisée en python 
+## Implémentation de base du système de stockage 
+Création de la base de donnée avec la table "fiche"  et avec les colonnes utilisée en python 
+
+## Création de la base de donnée interactive
+J'ai améliorer la base de donnée pour qu'elle soit entièrement fonctionnelle et qu'elle interagisse avec les fiches qu'on crée dans le programme. Maintenant les fiches ne sont plus stockées en mémoire temporaire. Mais elles sont stockées dans une base de donnée locale. Après j'ai également crée la table deck et mis en place le système pour enregistrer les decks dans la base de donnée.   
