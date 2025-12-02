@@ -79,6 +79,11 @@ Ce système basique qui a été amélioré depuis permettait de créer/modifier/
 
 J'ai également travaillé à améliorer le cahier des charges suites aux remarques et recommandations du professeur.
 
+<img width="956" height="763" alt="image" src="https://github.com/user-attachments/assets/78b41032-4cd9-42b8-b918-58b532f5b321" />
+
+<img width="804" height="536" alt="image" src="https://github.com/user-attachments/assets/da3fa48c-2f6c-43a0-97ab-c9df37629d68" />
+
+
 # Bastien
 
 ## Implémentation de base du système de stockage 
