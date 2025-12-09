@@ -90,4 +90,15 @@ J'ai également travaillé à améliorer le cahier des charges suites aux remarq
 Création de la base de donnée avec la table "fiche"  et avec les colonnes utilisée en python 
 
 ## Création de la base de donnée interactive
-J'ai améliorer la base de donnée pour qu'elle soit entièrement fonctionnelle et qu'elle interagisse avec les fiches qu'on crée dans le programme. Maintenant les fiches ne sont plus stockées en mémoire temporaire. Mais elles sont stockées dans une base de donnée locale. Après j'ai également crée la table deck et mis en place le système pour enregistrer les decks dans la base de donnée.   
+J'ai améliorer la base de donnée pour qu'elle soit entièrement fonctionnelle et qu'elle interagisse avec les fiches qu'on crée dans le programme. Maintenant les fiches ne sont plus stockées en mémoire temporaire. Mais elles sont stockées dans une base de donnée locale. Après j'ai également crée la table deck et mis en place le système pour enregistrer les decks dans la base de donnée. Également possible de lier une fiche à un deck qui sera enregistré dans la DB.
+
+## Lier fiche à un/plusieurs Decks
+Maintenant il est possible de lier une fiche à un ou plusieurs Decks. De façon à plus tard ajouter la fonctionnalité pour étudier seulement 1 deck à la place de d'office étudier toutes les fiches.
+
+## Fonctionnalité "étudier seulement ce deck là" 
+Grâce à cet ajout il est possible d'étudier seulement 1 deck de façon à faire seulement les fiches du deck géographie par exemple. Tous les affichages sont également interactif.
+
+## Système de vrai ou faux
+Ajout qui permet de savoir si notre réponse est vraie ou fausse. N'est pas sensible aux espaces ou à la cassé
+
+
