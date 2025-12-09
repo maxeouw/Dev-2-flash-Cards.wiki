@@ -92,6 +92,11 @@ Création de la base de donnée avec la table "fiche"  et avec les colonnes util
 ## Création de la base de donnée interactive
 J'ai améliorer la base de donnée pour qu'elle soit entièrement fonctionnelle et qu'elle interagisse avec les fiches qu'on crée dans le programme. Maintenant les fiches ne sont plus stockées en mémoire temporaire. Mais elles sont stockées dans une base de donnée locale. Après j'ai également crée la table deck et mis en place le système pour enregistrer les decks dans la base de donnée. Également possible de lier une fiche à un deck qui sera enregistré dans la DB.
 
+## Exception pour pouvoir supprimer la DB
+Petite exception simplement pour supprimer les tables de la db car j'ai du ajouter des colonnes dans certaines table
+<img width="409" height="646" alt="image" src="https://github.com/user-attachments/assets/69684e8c-549f-4da2-8e14-f592a900d4b5" />
+ 
+
 ## Lier fiche à un/plusieurs Decks
 Maintenant il est possible de lier une fiche à un ou plusieurs Decks. De façon à plus tard ajouter la fonctionnalité pour étudier seulement 1 deck à la place de d'office étudier toutes les fiches.
 
