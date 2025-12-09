@@ -94,8 +94,7 @@ J'ai améliorer la base de donnée pour qu'elle soit entièrement fonctionnelle 
 
 ## Exception pour pouvoir supprimer la DB
 Petite exception simplement pour supprimer les tables de la db car j'ai du ajouter des colonnes dans certaines table
-<img width="409" height="646" alt="image" src="https://github.com/user-attachments/assets/69684e8c-549f-4da2-8e14-f592a900d4b5" />
- 
+<img width="456" height="184" alt="image" src="https://github.com/user-attachments/assets/01c14bf0-4630-47e6-ad3f-54132247fd58" /> 
 
 ## Lier fiche à un/plusieurs Decks
 Maintenant il est possible de lier une fiche à un ou plusieurs Decks. De façon à plus tard ajouter la fonctionnalité pour étudier seulement 1 deck à la place de d'office étudier toutes les fiches.
