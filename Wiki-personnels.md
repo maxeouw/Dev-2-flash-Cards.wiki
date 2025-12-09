@@ -95,6 +95,8 @@ J'ai améliorer la base de donnée pour qu'elle soit entièrement fonctionnelle 
 ## Lier fiche à un/plusieurs Decks
 Maintenant il est possible de lier une fiche à un ou plusieurs Decks. De façon à plus tard ajouter la fonctionnalité pour étudier seulement 1 deck à la place de d'office étudier toutes les fiches.
 
+<img width="782" height="397" alt="image" src="https://github.com/user-attachments/assets/d87bd1f7-6a03-4bd5-8954-48e35408b421" />
+
 ## Fonctionnalité "étudier seulement ce deck là" 
 Grâce à cet ajout il est possible d'étudier seulement 1 deck de façon à faire seulement les fiches du deck géographie par exemple. Tous les affichages sont également interactif.
 
