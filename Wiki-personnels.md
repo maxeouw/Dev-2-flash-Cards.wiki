@@ -100,7 +100,12 @@ Maintenant il est possible de lier une fiche à un ou plusieurs Decks. De façon
 ## Fonctionnalité "étudier seulement ce deck là" 
 Grâce à cet ajout il est possible d'étudier seulement 1 deck de façon à faire seulement les fiches du deck géographie par exemple. Tous les affichages sont également interactif.
 
+<img width="606" height="309" alt="image" src="https://github.com/user-attachments/assets/da3497f5-9cf8-4661-987d-e2d9f6fd610b" />
+
+
 ## Système de vrai ou faux
 Ajout qui permet de savoir si notre réponse est vraie ou fausse. N'est pas sensible aux espaces ou à la cassé
 
+<img width="323" height="416" alt="image" src="https://github.com/user-attachments/assets/df70a8a3-705a-46c5-991e-8ee30b4f0978" />
+<img width="315" height="402" alt="image" src="https://github.com/user-attachments/assets/0dd36a17-eb16-4720-8c5b-d7f6eb921134" />
 
