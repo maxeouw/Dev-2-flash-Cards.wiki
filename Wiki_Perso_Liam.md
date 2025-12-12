@@ -56,6 +56,13 @@ Lors de cette première étape du projet, j’ai travaillé sur l’**interface 
   - l’édition de fiches.
 - Utilisation de Tkinter/ttk pour les composants graphiques (boutons, labels, tableaux) avec un style visuel cohérent (thème `clam`, couleurs et polices uniformes).
 
+<img width="1323" height="180" alt="image" src="https://github.com/user-attachments/assets/502fc5c4-18b8-4c9d-90a7-437e99f6c1e7" />
+
+<img width="956" height="763" alt="image" src="https://github.com/user-attachments/assets/cd5317d0-f0f6-40a2-86a1-8502a3b84f8f" />
+
+<img width="804" height="536" alt="image" src="https://github.com/user-attachments/assets/014339aa-730e-4068-9849-7ade616a31c6" />
+
+
 #### Limites à ce stade
 
 À ce moment du projet, la **base de données n’était pas encore connectée** à ces actions :
