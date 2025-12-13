@@ -71,7 +71,7 @@ L'exception est donc relevée dans la méthode ajouter_fiche_a_deck()
 
 Et elle est lancée et attrapée dans la classe DeckDetailPage qui sert à éditer les decks: l'exception est lancée (try) lorsque la méthode ajouter_fiche_a_deck est appelée, et est attrappée (Except) lorsque le deck est introuvable ou lorsqu'une autre erreur inconnue apparait.
 
-(lien commit)
+[lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/commit/1f76015e8902e711955f09deb4ceecf0b74cbb17)
 
 ### 7. Séance 2 — Avancé
 
