@@ -20,11 +20,25 @@ Les 5 premiers points du cahier des charges ont été initalement réalisés par
 
 ### 2. Séance 1 — Diagramme UML
 
-Une premiere version du diagramme UML à été réalisée par ma part, il contenait l'entiereté des classes prévues pour le projet. Suite aux remarques reçues apres la premiere séance nous avons réduits le diagramme en incorporant uniquement les classes de données. J'ai ensuite effectué des modifications concernant le sens de la relation. Après la deuxieme séance, de nouvelles instructions nous ont été donné car il n'y avait pas assez de classes en relations dans le diagramme. J'ai donc effectués les derniers changements et ai rajouté les autres classes en relation avec celles présentent dans le diagramme de base.
+Une premiere version du diagramme UML à été réalisée par ma part, il contenait l'entiereté des classes prévues pour le projet. Suite aux remarques reçues apres la premiere séance nous avons réduits le diagramme en incorporant uniquement les classes de données. J'ai ensuite effectué des modifications concernant le sens de la relation. Après la deuxieme séance, de nouvelles instructions nous ont été donné car il n'y avait pas assez de classes en relations dans le diagramme. J'ai donc effectués les derniers changements et ai rajouté les autres classes en relation avec celles présentent dans le diagramme de base. Aprés cela j'ai également changé les noms des classes sur l'uml afin que ceux-ci soient cohérant avec le code.
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
+
+L'entiereté du code à été écrit suivant les carractéristiques de la programmation orientée objet. Chaque classe contient un constructeur qui crée l'objet pour pouvoir l'instancier. Plusieurs facettes de la POO sont utilisées dans notre code:
+
+#### Héritage:
+
+Chaque pages de l'applications héritent de la page main_window.py, celle-ci contient plusieurs attributs dans son constructeur et les faits hériter aux différentes pages de l'applications.
+
+Par exemple, dans la page d'ajout des fiches "add_card_page.py" la classe AddFormPage hérite de certains attributs de sa classe mére (MainWindow) via super().__init__():
+
+<img width="960" height="122" alt="image" src="https://github.com/user-attachments/assets/a657a30e-755b-4e96-8f37-79e57b703c2b" />
+
+#### Composition:
+
+#### 
 
 ### 4. Séance 2 — @property
 
