@@ -48,7 +48,8 @@ La classe FormsManager crée les fiches et les decks au sain de son constructeur
 
 Dans la classe FormsManager, l'attribut __next_deck_id est un attribut privé et dois etre accédé via le getter next_deck_id()
 
-(lien commit)
+[lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/commit/5327006b4296fc1e038b0a3b8afa24838f6ad868)
+
 <img width="1220" height="400" alt="image" src="https://github.com/user-attachments/assets/360c114a-c9c1-4876-be73-4cb3aac74d8d" />
 
 ### 5. Séance 2 — Containers
