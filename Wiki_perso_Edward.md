@@ -78,7 +78,9 @@ Et elle est lancée et attrapée dans la classe DeckDetailPage qui sert à édit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
+Des spécifications pre post ont été ajoutées pour la méthode create_form dans formsManager: 
 
+(lien commit)
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
