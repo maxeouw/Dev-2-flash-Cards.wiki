@@ -48,15 +48,37 @@ La classe FormsManager crée les fiches et les decks au sain de son constructeur
 
 Dans la classe FormsManager, l'attribut __next_deck_id est un attribut privé et dois etre accédé via le getter next_deck_id()
 
+(lien commit)
+<img width="1220" height="400" alt="image" src="https://github.com/user-attachments/assets/360c114a-c9c1-4876-be73-4cb3aac74d8d" />
+
 ### 5. Séance 2 — Containers
 
+Nous utilisons les containers dans le code sous forme de listes.
+Dans la classe FormsManager, les fiches et les decks sont créés sous forme de listes python:
+
+<img width="518" height="78" alt="image" src="https://github.com/user-attachments/assets/f90d99b2-bac3-416a-87e9-9200e5d3cefa" />
+
 ### 6. Séance 2 — Exception
+
+La classe FormsManager continent une méthode pour lier les decks à des fiches, une classe à été créée pour relever une exception si les decks sont introuvables. 
+
+<img width="764" height="120" alt="image" src="https://github.com/user-attachments/assets/893d0c35-0091-4561-affd-e8b7882d316a" />
+
+L'exception est donc relevée dans la méthode ajouter_fiche_a_deck()
+
+<img width="886" height="44" alt="image" src="https://github.com/user-attachments/assets/55beb2cd-5097-4db9-ae80-ea10488efb25" />
+
+Et elle est lancée et attrapée dans la classe DeckDetailPage qui sert à éditer les decks: l'exception est lancée (try) lorsque la méthode ajouter_fiche_a_deck est appelée, et est attrappée (Except) lorsque le deck est introuvable ou lorsqu'une autre erreur inconnue apparait.
+
+(lien commit)
 
 ### 7. Séance 2 — Avancé
 
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
+
+
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
