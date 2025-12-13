@@ -36,11 +36,17 @@ Par exemple, dans la page d'ajout des fiches "add_card_page.py" la classe AddFor
 
 <img width="960" height="122" alt="image" src="https://github.com/user-attachments/assets/a657a30e-755b-4e96-8f37-79e57b703c2b" />
 
-#### Composition:
+#### Agrégation:
 
-#### 
+La classe FormsManager crée les fiches et les decks au sain de son constructeur mais celles-ci existent ailleurs de FormsManager et ne dépendent pas du cycle de vie de la classe, il s'agit donc d'une relation d'aggrégation entre les deux classes:
+
+<img width="704" height="332" alt="image" src="https://github.com/user-attachments/assets/4eb1e5a7-0118-409b-8edc-9d6ebef69fdc" />
+
+#### Encapsulation:
 
 ### 4. Séance 2 — @property
+
+Dans la classe FormsManager, l'attribut __next_deck_id est un attribut privé et dois etre accédé via le getter next_deck_id()
 
 ### 5. Séance 2 — Containers
 
