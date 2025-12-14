@@ -57,6 +57,12 @@ On peut voir que la classe FormsManager gère les listes de fiches et de decks. 
 
 #### Encapsulation:
 
+L'encapsulation consiste à regrouper les attributs et les méthodes qui les manipulent au sein d'une même classe, tout en cachant les détails d'implémentation. Cela protège la classe d'un changement accidentel du code.
+
+<img width="924" height="683" alt="image" src="https://github.com/user-attachments/assets/3520d4b9-2ed5-48a1-b023-6553dc0dd0be" />
+
+Dans la classe Form, que l'on peut trouver dans le fichier models.py, nous utilisons des propriétés (@property) pour contrôler l'accès à certaines données. Par exemple, l'attribut `reponse` est une propriété qui permet de maintenir la compatibilité avec l'ancien code qui s'attendait à une chaîne unique, alors que nous stockons désormais une liste de réponses.
+
 ### 4. Séance 2 — @property
 
 ### 5. Séance 2 — Containers
