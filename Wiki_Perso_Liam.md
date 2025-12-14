@@ -65,9 +65,31 @@ Dans la classe Form, que l'on peut trouver dans le fichier models.py, nous utili
 
 ### 4. Séance 2 — @property
 
+- Les décorateurs `@property` permettent d'accéder à des méthodes comme s'il s'agissait d'attributs classiques, tout en gardant la possibilité d'ajouter une logique de validation ou de transformation lors de l'accès ou de la modification (via le setter).
+
+Dans la classe `Form` que l'on trouve dans le fichier models.py, nous avons utilisé `@property` pour gérer la compatibilité entre l'ancien format (qui n'autorisait une seule réponse) et le nouveau format (désormais une liste de réponses multiples).
+
+<img width="909" height="298" alt="image" src="https://github.com/user-attachments/assets/a8a7764a-d3b8-4272-aee2-f10d77e6bfc9" />
+
+Grâce à cela, on peut écrire `ma_fiche.reponse` = "Bruxelles" et le setter transformera automatiquement cette valeur en ["Bruxelles"] pour la stocker dans l'attribut réel `self.reponses`.
+
 ### 5. Séance 2 — Containers
 
+- Les containers sont des structures de données permettant de stocker et d'organiser plusieurs objets.
+
+Dans la méthode `load_all_decks` de la classe `StorageManager` que l'on peut trouver dans le fichier storage.py, nous utilisons une liste pour collecter les objets Deck au fur et à mesure que nous les reconstruisons depuis la base de données
+
+<img width="1105" height="622" alt="image" src="https://github.com/user-attachments/assets/77b608ab-19a2-4d96-b64b-5edf32ee097a" />
+
+La liste `decks[]` sert de conteneur temporaire pour transmettre tous les objets du gestionnaire de stockage vers le gestionnaire de formulaires.
+
 ### 6. Séance 2 — Exception
+
+- La gestion des exceptions permet de traiter les erreurs sans faire planter l'application.
+
+<img width="809" height="191" alt="image" src="https://github.com/user-attachments/assets/a2d7e3fc-a586-43cf-ad34-500c97a0d40d" />
+
+Gestion des erreurs en SQL dans la classe StorageManager dans le fichier storage.py. Le code est actuellement commenté mais il permet, si déommenté, d'ignorer des erreurs lors du `DROP TABLE (par exemple si la table n'existe pas) afin de ne pas faire planter le programme.
 
 ### 7. Séance 2 — Avancé
 
