@@ -40,7 +40,19 @@ L'ensemble du code a été conçu en respectant les principes de la programmatio
 
 L'héritage est un mécanisme qui permet de créer des nouvelles classes basées sur les anciennes, favorisant la réutilisation du code. 
 
+Dans notre application, toutes les pages de l'interface graphique héritent de la classe ttk.Frame. Sur le screen, la classe AddFormPage, que l'on peut retrouver dans le fichier add_form_page.py, hérite de ttk.Frame, ce qui lui permet de se comporter comme un conteneur graphique standard tout en ajoutant ses propres spécificités.
+
+<img width="666" height="110" alt="image" src="https://github.com/user-attachments/assets/925582b0-0dc5-462a-a0b5-08f035bfbcd1" />
+
+L'appel super().__init__(parent) permet d'initialiser la classe mère (ttk.Frame) avant d'ajouter les onglets spécifiques à la page d'ajout.
+
 #### Agrégation:
+
+L'agrégation est le fait qu'une classe en utilise une autre sans que le cycle de vie de ces deux classes soit lié.
+
+On peut voir que la classe FormsManager gère les listes de fiches et de decks. Même si FormsManager manipule ces objets, leur cycle de vie n'est pas lié et les listes et decks sont des entités indépendantes qui peuvent exister en dehors du gestionnaire, notamment dans la base de données.
+
+<img width="786" height="357" alt="image" src="https://github.com/user-attachments/assets/59cfd741-a50e-4d55-939e-87d825c43f17" />
 
 
 #### Encapsulation:
