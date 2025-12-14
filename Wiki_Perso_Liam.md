@@ -34,9 +34,11 @@ Ce travail a permis d’avoir un UML plus cohérent avec le code que nous avons 
 
 ### 3. Séance 1 — Base OO
 
+L'ensemble du code a été conçu en respectant les principes de la programmation orientée objet. Chaque classe définit la structure et le comportement des objets manipulés par l'application.
 
 #### Héritage:
 
+L'héritage est un mécanisme qui permet de créer des nouvelles classes basées sur les anciennes, favorisant la réutilisation du code. 
 
 #### Agrégation:
 
