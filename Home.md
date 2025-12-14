@@ -54,4 +54,4 @@ Référencer les liens, docs, tutos utiles.
 
 ### Diagramme UML
 
-<img width="576" height="565" alt="image" src="https://github.com/user-attachments/assets/ffd9659b-5220-40fd-95ce-9f9062d04579" />
+<img width="772,5" height="771" alt="image" src="https://github.com/user-attachments/assets/14cd5533-f667-493a-bf53-1f589c25a59d" />
