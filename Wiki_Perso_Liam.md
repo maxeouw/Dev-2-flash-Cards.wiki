@@ -32,7 +32,17 @@ J’ai retravaillé le schéma UML initial (proposé par Edward) pour le rapproc
 Ce travail a permis d’avoir un UML plus cohérent avec le code que nous avons commencé à développer ensuite.
 
 
-### 3. Séance 1 — 
+### 3. Séance 1 — Base OO
+
+
+#### Héritage:
+
+
+#### Agrégation:
+
+
+#### Encapsulation:
+
 ### 4. Séance 2 — @property
 
 ### 5. Séance 2 — Containers
