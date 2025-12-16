@@ -83,6 +83,10 @@ Des spécifications pre post ont été ajoutées pour la méthode create_form da
 
 [lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/commit/b4b0fa27a1bbd69f045408b3298ae27bf692382a)
 
+Ainsi que pour la méthode delete_forms de la classe formsManager:
+
+[Lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/commit/fe4ac47aa0624e2066539367e51a7a056a2a7705)
+
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
