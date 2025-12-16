@@ -79,6 +79,8 @@ Et elle est lancée et attrapée dans la classe DeckDetailPage qui sert à édit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 
+#### Spécifications:
+
 Des spécifications pre post ont été ajoutées pour la méthode create_form dans formsManager: 
 
 [lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/commit/b4b0fa27a1bbd69f045408b3298ae27bf692382a)
@@ -86,6 +88,12 @@ Des spécifications pre post ont été ajoutées pour la méthode create_form da
 Ainsi que pour la méthode delete_forms de la classe formsManager:
 
 [Lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/commit/fe4ac47aa0624e2066539367e51a7a056a2a7705)
+
+#### Tests unitaires
+
+des tests unitaires ont été réalisé pour les méthodes create_forms et delete_forms de la classe formsManager:
+
+
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
