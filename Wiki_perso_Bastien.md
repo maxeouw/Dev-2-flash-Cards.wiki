@@ -8,18 +8,17 @@ Eloin Bastien
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-Le code respecte les principes OO (constructeurs, méthodes).
-*   **Agrégation** : `StorageManager` gère des listes de `Form` sans posséder leur cycle de vie.
+Le code respecte les principes de la programmation orientée objet : chaque classe possède un constructeur et des méthodes claires.
+*   **Agrégation** : La classe `StorageManager` gère les fiches et les decks sous forme de listes, sans contrôler leur cycle de vie, ce qui correspond à une relation d’agrégation.
 <img width="583" height="174" alt="image" src="https://github.com/user-attachments/assets/89911699-eddf-4904-bd39-629ea020554f" />
 
-*   **Encapsulation** : Usage d'attributs privés `_rate` et `_actif` dans `AudioManager`.
+*   **Encapsulation** : Dans `AudioManager`, les attributs `_rate` et `_actif` sont privés et accessibles uniquement via des propriétés, ce qui protège l’état interne de la classe.
 <img width="642" height="453" alt="image" src="https://github.com/user-attachments/assets/210bb47e-6180-4ffa-89d2-06208107234e" />
 
 [Lien vers le fichier audio_manager.py](lien_github)
 
 ### 4. Séance 2 — @property
-Utilisation de getters/setters pour valider les données.
-*   `rate` : Vérifie que la vitesse est entre 50 et 300.
+Les décorateurs `@property` sont utilisés pour valider les valeurs avant de les affecter aux attributs privés.*   `rate` : Vérifie que la vitesse est entre 50 et 300.
 *   `actif` : Vérifie que l'état est un booléen.
 [Lien vers le commit](https://github.com/maxeouw/Dev-2-flash-Cards/compare/18bb4f34d683f219f49621f6dfba3929ea34e60b...d87b68c210e806bdfaf365579821ad3065703a3c?diff=unified&w#diff-7b72ca3311e33c26ac4270f0b537d936191b3c270f9a2d2103a69e8bd9371902)
 <img width="642" height="453" alt="image" src="https://github.com/user-attachments/assets/bd9ac8b0-1fca-4ffa-aeb3-3c800ada861d" />
@@ -51,9 +50,9 @@ Elles sont levées (`raise`) dans le backend en cas d'erreur technique et attrap
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests
-*   **Spécifications** : Rédigées en format PRE/POST/EXCEPTIONS pour les setters de `AudioManager`.
+*   **Spécifications** : Rédigées en format PRE/POST pour les setters de `AudioManager`.
 *   **Tests Unitaires** : 10 tests exécutés avec succès (`unittest`) couvrant les cas nominaux et les erreurs.
-[Lien vers test_audio_manager.py](lien_github)
+[Lien vers test_audio_manager.py](https://github.com/maxeouw/Dev-2-flash-Cards/compare/97911deba393a0adddb061ed8a6d83a7c553134f...ab03b4f5f0f93984e7b6d3dd422809f708672c42)
 
 
 ## Bonus
@@ -68,6 +67,12 @@ Amélioration de **l'accessibilité** de l'application :
 - Interface adaptée pour utilisateurs en situation de handicap (naviguer dans les menus via les touches directionnelles)
 
 [lien commit (simplement dans le menus principal)](https://github.com/maxeouw/Dev-2-flash-Cards/compare/b4b0fa27a1bbd69f045408b3298ae27bf692382a...87a09ea54af8787c35d54011639cf88cf64fdaff)
+
+[lien commit (ajouté l'accessibilité en mode révision)](https://github.com/maxeouw/Dev-2-flash-Cards/compare/87a09ea54af8787c35d54011639cf88cf64fdaff...18bb4f34d683f219f49621f6dfba3929ea34e60b)
+19f49621f6dfba3929ea34e60b)
+9621f6dfba3929ea34e60b)
+19f49621f6dfba3929ea34e60b)
+ds/compare/b4b0fa27a1bbd69f045408b3298ae27bf692382a...87a09ea54af8787c35d54011639cf88cf64fdaff)
 
 [lien commit (ajouté l'accessibilité en mode révision)](https://github.com/maxeouw/Dev-2-flash-Cards/compare/87a09ea54af8787c35d54011639cf88cf64fdaff...18bb4f34d683f219f49621f6dfba3929ea34e60b)
 19f49621f6dfba3929ea34e60b)
