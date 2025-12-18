@@ -10,29 +10,43 @@ Eloin Bastien
 ### 3. Séance 1 — Base OO
 Le code respecte les principes OO (constructeurs, méthodes).
 *   **Agrégation** : `StorageManager` gère des listes de `Form` sans posséder leur cycle de vie.
+<img width="583" height="174" alt="image" src="https://github.com/user-attachments/assets/89911699-eddf-4904-bd39-629ea020554f" />
+
 *   **Encapsulation** : Usage d'attributs privés `_rate` et `_actif` dans `AudioManager`.
+<img width="642" height="453" alt="image" src="https://github.com/user-attachments/assets/210bb47e-6180-4ffa-89d2-06208107234e" />
+
 [Lien vers le fichier audio_manager.py](lien_github)
 
 ### 4. Séance 2 — @property
 Utilisation de getters/setters pour valider les données.
 *   `rate` : Vérifie que la vitesse est entre 50 et 300.
 *   `actif` : Vérifie que l'état est un booléen.
-[Lien vers le commit](lien_github)
+[Lien vers le commit](https://github.com/maxeouw/Dev-2-flash-Cards/compare/18bb4f34d683f219f49621f6dfba3929ea34e60b...d87b68c210e806bdfaf365579821ad3065703a3c?diff=unified&w#diff-7b72ca3311e33c26ac4270f0b537d936191b3c270f9a2d2103a69e8bd9371902)
+<img width="642" height="453" alt="image" src="https://github.com/user-attachments/assets/bd9ac8b0-1fca-4ffa-aeb3-3c800ada861d" />
+
 
 ### 5. Séance 2 — Containers
 *   **Listes** : Utilisées pour stocker les résultats de la BDD (`fetchall()`) et les widgets.
+[Lien vers le code](https://github.com/maxeouw/Dev-2-flash-Cards/compare/a2ea1f320a04e9133ea71710a19a2dc3b430a8f1...e4fa747cfb248fada6b290ca35d77353c11b91e1#diff-8d4f664048c17521f71fb48286799c359d10955be7d8b9b8f449f159029de882R149)
+
+<img width="429" height="142" alt="image" src="https://github.com/user-attachments/assets/0fc941f5-4596-4c7b-8a6c-01be2037eda2" />
+
 *   **Tuples** : Utilisés pour les paramètres SQL immuables.
 [Lien vers le code](lien_github)
 
 ### 6. Séance 2 — Exception
 Création d'exceptions personnalisées `DatabaseError` et `AudioError`.
 Elles sont levées (`raise`) dans le backend en cas d'erreur technique et attrapées (`try/except`) dans l'interface.
-[Lien vers le commit](lien_github)
+[Lien vers le commit](https://github.com/maxeouw/Dev-2-flash-Cards/compare/b4b0fa27a1bbd69f045408b3298ae27bf692382a...87a09ea54af8787c35d54011639cf88cf64fdaff)
+<img width="513" height="161" alt="image" src="https://github.com/user-attachments/assets/b1c8a636-720d-4e72-8063-55940d20b26a" />
 
 ### 7. Séance 2 — Avancé
-1.  **Lambda** : Utilisées pour les bindings d'événements dynamiques dans `setup_full_accessibility`. [Lien](lien_github)
+1.  **Lambda** : Utilisées pour les bindings d'événements dynamiques dans `setup_full_accessibility`. [Lien](https://github.com/maxeouw/Dev-2-flash-Cards/compare/87a09ea54af8787c35d54011639cf88cf64fdaff...18bb4f34d683f219f49621f6dfba3929ea34e60b)
+<img width="783" height="310" alt="image" src="https://github.com/user-attachments/assets/262e9a48-00cb-4629-bc05-1148416746fa" />
+
 2.  **List Comprehension** : Utilisée pour extraire efficacement les IDs des fiches (`[f[0] for f in rows]`). [Lien](lien_github)
-3.  **Threading & Lock** : Gestion de la synthèse vocale asynchrone pour ne pas bloquer l'UI. [Lien](lien_github)
+3.  **Threading & Lock** : Gestion de la synthèse vocale asynchrone pour ne pas bloquer l'UI. [Lien](https://github.com/maxeouw/Dev-2-flash-Cards/compare/b4b0fa27a1bbd69f045408b3298ae27bf692382a...87a09ea54af8787c35d54011639cf88cf64fdaff)
+<img width="753" height="162" alt="image" src="https://github.com/user-attachments/assets/d71032b9-a0f9-4f4f-8d52-3795d7692ad3" />
 
 ## Valider le code produit
 
@@ -56,4 +70,6 @@ Amélioration de **l'accessibilité** de l'application :
 [lien commit (simplement dans le menus principal)](https://github.com/maxeouw/Dev-2-flash-Cards/compare/b4b0fa27a1bbd69f045408b3298ae27bf692382a...87a09ea54af8787c35d54011639cf88cf64fdaff)
 
 [lien commit (ajouté l'accessibilité en mode révision)](https://github.com/maxeouw/Dev-2-flash-Cards/compare/87a09ea54af8787c35d54011639cf88cf64fdaff...18bb4f34d683f219f49621f6dfba3929ea34e60b)
+19f49621f6dfba3929ea34e60b)
+9621f6dfba3929ea34e60b)
 19f49621f6dfba3929ea34e60b)
