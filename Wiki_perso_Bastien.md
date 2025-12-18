@@ -7,30 +7,44 @@ Eloin Bastien
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
-### 1. Implémentation de la Base de Données
+### 3. Séance 1 — Base OO
+Le code respecte les principes OO (constructeurs, méthodes).
+*   **Agrégation** : `StorageManager` gère des listes de `Form` sans posséder leur cycle de vie.
+*   **Encapsulation** : Usage d'attributs privés `_rate` et `_actif` dans `AudioManager`.
+[Lien vers le fichier audio_manager.py](lien_github)
 
-J'ai implémenté la **persistance des données** avec SQLite dans `storage.py` :
-- Création des tables (fiches, decks)
-- Sauvegarde et chargement des données
-- Gestion des relations entre fiches et decks
+### 4. Séance 2 — @property
+Utilisation de getters/setters pour valider les données.
+*   `rate` : Vérifie que la vitesse est entre 50 et 300.
+*   `actif` : Vérifie que l'état est un booléen.
+[Lien vers le commit](lien_github)
 
-[lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/compare/cfbacd8c619fedad7995fdcb37275013915fa26c...8ae9a55558ab1ffaf9b014f7e20c98064cc95c7e)
+### 5. Séance 2 — Containers
+*   **Listes** : Utilisées pour stocker les résultats de la BDD (`fetchall()`) et les widgets.
+*   **Tuples** : Utilisés pour les paramètres SQL immuables.
+[Lien vers le code](lien_github)
 
-### 2. Relation entre Fiches et Decks
+### 6. Séance 2 — Exception
+Création d'exceptions personnalisées `DatabaseError` et `AudioError`.
+Elles sont levées (`raise`) dans le backend en cas d'erreur technique et attrapées (`try/except`) dans l'interface.
+[Lien vers le commit](lien_github)
 
-J'ai développé la **liaison des fiches aux decks** :
-- Méthode `ajouter_fiche_a_deck()` dans `FormManager`
-- Permet d'organiser les fiches par thème/catégorie
+### 7. Séance 2 — Avancé
+1.  **Lambda** : Utilisées pour les bindings d'événements dynamiques dans `setup_full_accessibility`. [Lien](lien_github)
+2.  **List Comprehension** : Utilisée pour extraire efficacement les IDs des fiches (`[f[0] for f in rows]`). [Lien](lien_github)
+3.  **Threading & Lock** : Gestion de la synthèse vocale asynchrone pour ne pas bloquer l'UI. [Lien](lien_github)
 
-[lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/compare/e0d4156596183ec0ef131a7a1645beb86f7be92b...ea169e10051020548a6e0480db629f06da4a155e)
+## Valider le code produit
 
-### 3. Encapsulation avec @property
+### 8. Séance 3 — Spécifications et tests
+*   **Spécifications** : Rédigées en format PRE/POST/EXCEPTIONS pour les setters de `AudioManager`.
+*   **Tests Unitaires** : 10 tests exécutés avec succès (`unittest`) couvrant les cas nominaux et les erreurs.
+[Lien vers test_audio_manager.py](lien_github)
 
-Implémentation des **getters/setters** dans `AudioManager` :
-- Attributs privés `_actif` et `_rate`
-- Validation des données (booléen, plage 50-300)
 
-[lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/compare/18bb4f34d683f219f49621f6dfba3929ea34e60b...d87b68c210e806bdfaf365579821ad3065703a3c)
+## Bonus
+Implémentation d'une base de données **SQLite** relationnelle au lieu de fichiers plats.
+
 
 ### 4. Accessibilité et Déontologie
 
@@ -42,3 +56,4 @@ Amélioration de **l'accessibilité** de l'application :
 [lien commit (simplement dans le menus principal)](https://github.com/maxeouw/Dev-2-flash-Cards/compare/b4b0fa27a1bbd69f045408b3298ae27bf692382a...87a09ea54af8787c35d54011639cf88cf64fdaff)
 
 [lien commit (ajouté l'accessibilité en mode révision)](https://github.com/maxeouw/Dev-2-flash-Cards/compare/87a09ea54af8787c35d54011639cf88cf64fdaff...18bb4f34d683f219f49621f6dfba3929ea34e60b)
+19f49621f6dfba3929ea34e60b)
