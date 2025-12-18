@@ -26,7 +26,11 @@ Une premiere version du diagramme UML à été réalisée par ma part, il conten
 
 ### 3. Séance 1 — Base OO
 
-L'entiereté du code à été écrit suivant les carractéristiques de la programmation orientée objet. Chaque classe contient un constructeur qui crée l'objet pour pouvoir l'instancier. Plusieurs facettes de la POO sont utilisées dans notre code:
+L'entiereté du code à été écrit suivant les carractéristiques de la programmation orientée objet. Chaque classe contient un constructeur qui crée l'objet pour pouvoir l'instancier. 
+
+<img width="746" height="528" alt="image" src="https://github.com/user-attachments/assets/90e271be-7506-4867-861e-59d0464e881e" />
+
+Plusieurs facettes de la POO sont utilisées dans notre code:
 
 #### Héritage:
 
@@ -99,7 +103,21 @@ des tests unitaires ont été réalisé pour les méthodes create_forms et delet
 
 ### 9. Séance 3 — Participation
 
+#### En pratique:
+
+J'ai en premier lieu réalisé la premiere version du cahier des charges qui contenait les 5 premiers points. En parallele à cela j'ai également créé l'arborescence du projet ainsi que la premiere page en ui au début de la phase de développement. J'ai ensuite réalisé plusieurs fonctionnalités de l'application, notement le systeme de révision des cartes, d'abord en console interractive et ensuite sur une interface utilisateur. Mais aussi sur la logique métiers de gestion des cartes en créant la classe FormsManager et les classes de données Card et Deck.
+
+#### Dans l'organisation:
+
+J'ai initié un repository github afin de pouvoir collaborer sur le code plus facilement ainsi qu'un github project pour se répartir les taches techniques et user story plus facilement.
+
 ### 10. Séance 3 — Git
+
+#### Formats de noms de commit:
+
+Mes commits sont à chaque fois écrit sous le format suivant: "[Type de commit] Precision du message"
+
+#### Nombre de commits
 
 ## Bonus
 
