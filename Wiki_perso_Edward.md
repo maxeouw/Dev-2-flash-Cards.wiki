@@ -117,7 +117,16 @@ J'ai initié un repository github afin de pouvoir collaborer sur le code plus fa
 
 Mes commits sont à chaque fois écrit sous le format suivant: "[Type de commit] Precision du message"
 
-#### Nombre de commits
+#### Nombre de commits:
+
+J'ai réalisé 21 commits lors du projet
+
+#### Utilisation de branches:
+
+Nous avons uniquement travaillé avec la branche main. Cela s'est bien déroulé étant donné que nous étions en communications constantes pour les éventuels changements. Nous avions cela-dit établit les régles de bases pour le bon fonctionnement d'un projet avec une seule branche:
+- Faire des pull régulierement 
+- Vérifier que toutes les fonctionnalité de l'application fonctionnent avant de push ses modifications
+- Prévenir le reste du groupe des modifications que l'on compte faire afin de ne pas travailler à plusieurs sur la meme chose.
 
 ## Bonus
 
