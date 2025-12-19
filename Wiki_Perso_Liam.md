@@ -144,7 +144,44 @@ lien commit : https://github.com/maxeouw/Dev-2-flash-Cards/commit/6514a0de1c244d
 
 ### 9. Séance 3 — Participation
 
+Mon implication dans le projet s'est articulée autour de deux axes principaux : l'amélioration structurelle du projet et le développement de différentes fonctionnalités clés.
+
+- Amélioration du Cahier des Charges & Conception
+J'ai participé activement à la révision et à l'enrichissement du cahier des charges initial. J'ai notamment aidé à clarifier les spécifications techniques concernant la gestion des données (passage d'une réponse unique à des réponses multiples) et la structuration des exceptions, garantissant ainsi une base plus solide pour le développement.
+
+**Développement de Fonctionnalités Clés**  
+J'ai pris en charge l'implémentation de plusieurs modules essentiels à l'expérience utilisateur :
+
+- Gestion avancée des fiches : Développement complet du système de modification (`modify_form`), permettant de mettre à jour les questions et réponses en temps réel, aussi bien en mémoire que dans la base de données.
+
+- Système de Decks : Implémentation de la logique de création de paquets de cartes (`create_deck`), incluant la validation des données et la gestion des erreurs via des exceptions personnalisées (`DeckCreationError`).
+
+- Support des réponses multiples : Adaptation du modèle de données (`Form`) et de la logique de validation (`valider_reponse`) pour supporter plusieurs variantes de réponses correctes, améliorant ainsi la flexibilité de l'apprentissage et assouplissant la correction.
+
+**Qualité logicielle** 
+
+J'ai également contribué à la fiabilisation du code en mettant en place des tests unitaires ciblés (avec unittest et Mock) pour valider mes implémentations, assurant ainsi le bon fonctionnement des fonctionnalités critiques comme la création de decks et la gestion des réponses.
+
+
 ### 10. Séance 3 — Git
+
+#### Format des commits
+
+(git commit -m "mon message") Le message de mes commits permet de comprendre en une phrase ce que j'ai fait précisément.
+
+<img width="1025" height="65" alt="image" src="https://github.com/user-attachments/assets/ee0c8020-b146-4d9f-93a4-188b759e079b" />
+
+J'ai au total 9 commits au moment ou j'écris ce wiki (vendredi 19/12/2025) mais cela va changer car je vais participer à la finalisation du projet.
+Ces commits on tous été fait sur la branche `main`.
 
 ## Bonus
 
+**Github Project**
+
+Nous avons utilisé github project pour répartir les taches en User Stories.
+
+[Lien du github project](https://github.com/users/maxeouw/projects/2)
+
+**Model View Controller (MVC)**
+
+Notre application intégre bien les pratiques du MVC, notre logique métiers est placée dans un dossier core et séparée de l'interface utilisateur placée dans un dossier ui.
