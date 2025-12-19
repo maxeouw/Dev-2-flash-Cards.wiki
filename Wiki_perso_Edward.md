@@ -140,6 +140,7 @@ Nous avons uniquement travaillé avec la branche main. Cela s'est bien déroulé
 
 Nous avons utilisé github project pour répartir les taches en User Stories.
 
+[Lien du github project](https://github.com/users/maxeouw/projects/2)
 
 
 
