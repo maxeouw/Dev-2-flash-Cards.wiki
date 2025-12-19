@@ -44,7 +44,7 @@ Par exemple, dans la page d'ajout des fiches "add_card_page.py" la classe AddFor
 
 <img width="960" height="122" alt="image" src="https://github.com/user-attachments/assets/a657a30e-755b-4e96-8f37-79e57b703c2b" />
 
-
+[Lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/commit/68527e92a88e68252f224a5c9d583dc8af360bce)
 
 #### Agrégation:
 
@@ -52,7 +52,7 @@ La classe FormsManager crée les fiches et les decks au sain de son constructeur
 
 <img width="704" height="332" alt="image" src="https://github.com/user-attachments/assets/4eb1e5a7-0118-409b-8edc-9d6ebef69fdc" />
 
-
+[Lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/commit/107aeccc94b12d1df2e0d81e3e1dc5f658751eb2)
 
 ### 4. Séance 2 — @property
 
@@ -68,6 +68,8 @@ Nous utilisons les containers dans le code sous forme de listes.
 Dans la classe FormsManager, les fiches et les decks sont créés sous forme de listes python:
 
 <img width="518" height="78" alt="image" src="https://github.com/user-attachments/assets/f90d99b2-bac3-416a-87e9-9200e5d3cefa" />
+
+[Lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/commit/107aeccc94b12d1df2e0d81e3e1dc5f658751eb2)
 
 ### 6. Séance 2 — Exception
 
@@ -135,5 +137,9 @@ Nous avons uniquement travaillé avec la branche main. Cela s'est bien déroulé
 - Prévenir le reste du groupe des modifications que l'on compte faire afin de ne pas travailler à plusieurs sur la meme chose.
 
 ## Bonus
+
+Nous avons utilisé github project pour répartir les taches en User Stories.
+
+
 
 
