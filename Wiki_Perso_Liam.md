@@ -95,17 +95,50 @@ lien commit : https://github.com/maxeouw/Dev-2-flash-Cards/commit/de106116d97165
 
 ### 6. Séance 2 — Exception
 
-- La gestion des exceptions permet de traiter les erreurs sans faire planter l'application.
+- La gestion des exceptions permet de traiter les erreurs sans faire planter l'application. Nous avons implanté ici un mode de programmation par contrat (PRE/POST/RAISE).
 
-<img width="809" height="191" alt="image" src="https://github.com/user-attachments/assets/a2d7e3fc-a586-43cf-ad34-500c97a0d40d" />
+<img width="1031" height="628" alt="image" src="https://github.com/user-attachments/assets/99188c07-df8c-4a05-a47d-3f9003b47f6e" />
 
-Gestion des erreurs en SQL dans la classe StorageManager dans le fichier storage.py. Le code est actuellement commenté mais il permet, si déommenté, d'ignorer des erreurs lors du `DROP TABLE (par exemple si la table n'existe pas) afin de ne pas faire planter le programme.
+Dans la méthode `create_deck` présente dans formManager.py, nous avons défini un contrat clair : 
+
+- PRE : le nom ne peut être vide
+
+- RAISE : si cette condition n'est pas respectée, une exception `DeckCreationError` est levée
+
+<img width="662" height="131" alt="image" src="https://github.com/user-attachments/assets/44571b29-be60-4f9e-828e-47d47c63dbcb" />
+
+
+Cette exception est ensuite capturée et gérée dans l'interface graphique par le `try/exept`, et renvoie un message afin d'informer l'utilisateur de l'erreur.
+
+<img width="912" height="422" alt="image" src="https://github.com/user-attachments/assets/dd3527df-7743-46e5-bd58-c2056fd6d4a6" />
+
+lien commit : https://github.com/maxeouw/Dev-2-flash-Cards/commit/6f43919ad814d0fceb82cd1de7b532f5d0ae9741
 
 ### 7. Séance 2 — Avancé
 
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
+
+#### Tests unitaires 
+
+Pour garantir la robustesse des nouvelles fonctionnalités, une suite de tests unitaires a été mise en place en utilisant le framework `unittest` et le module `unittest.mock` pour simuler la base de données.
+
+Ces tests valident trois scénarios critiques :
+
+- Gestion des réponses multiples : Vérification que la création d'une fiche accepte et stocke correctement une liste de réponses (ex: ["Bruxelles", "Brussels"]) au lieu d'une valeur unique.
+
+- Création sécurisée de decks : Validation que la création d'un deck fonctionne pour un nom valide, mais lève bien l'exception DeckCreationError si le nom est vide ou invalide (respect du contrat PRE/RAISE).
+
+- Persistance des modifications : Contrôle que la méthode modify_form met correctement à jour l'objet en mémoire et appelle la méthode de persistance correspondante.
+
+L'exécution de la suite de tests confirme que ces comportements sont conformes aux spécifications (4 tests passés avec succès en 0.005s).
+
+<img width="1013" height="131" alt="image" src="https://github.com/user-attachments/assets/4fa7695f-6be0-4733-96bf-67f7c77901a3" />
+
+Ces tests ont été créés grâce à l'intelligence artificielle via le prompt : peux tu me générer des tests différents qui tournent autour de la création de plusieurs réponses pour une question et de la création d'un deck ainsi que de la possibilité de modifier une fiche?
+
+lien commit : https://github.com/maxeouw/Dev-2-flash-Cards/commit/6514a0de1c244d27d5501d29c0c0925fde2059ab
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
