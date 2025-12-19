@@ -1,4 +1,4 @@
-# Wiki personnel Eddward Gay
+# Wiki personnel Liam Gérard
 
 ## Nom de l'étudiant
 
