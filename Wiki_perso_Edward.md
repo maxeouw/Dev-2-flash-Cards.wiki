@@ -32,6 +32,8 @@ L'entiereté du code à été écrit suivant les carractéristiques de la progra
 
 Ici nous avons la classe FormsManager qui gere les cards, celle-ci contient un constructeur __init__()
 
+[Lien commit](https://github.com/maxeouw/Dev-2-flash-Cards/commit/107aeccc94b12d1df2e0d81e3e1dc5f658751eb2)
+
 Plusieurs facettes de la POO sont utilisées dans notre code:
 
 #### Héritage:
@@ -41,6 +43,8 @@ Chaque pages de l'applications héritent de la page main_window.py, celle-ci con
 Par exemple, dans la page d'ajout des fiches "add_card_page.py" la classe AddFormPage hérite de certains attributs de sa classe mére (MainWindow) via super().__init__():
 
 <img width="960" height="122" alt="image" src="https://github.com/user-attachments/assets/a657a30e-755b-4e96-8f37-79e57b703c2b" />
+
+
 
 #### Agrégation:
 
