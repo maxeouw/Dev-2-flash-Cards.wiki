@@ -1,19 +1,11 @@
-## Implementation du systéme de révision espacée
+# Wiki personnel Sabaceag Denis
+## Nom de l'étudiant 
 
-Création de la classe spacedRepetitionEngine:
+Sabaceag Denis Paul
 
-Contenu de la classe:
+## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
-1. Identification de la fiche à réviser
+<img width="703" height="329" alt="image" src="https://github.com/user-attachments/assets/d3ca2e33-86bb-4fd4-a2db-dd2762ce7aaa" />
 
-2. Présentation de la fiche à l’utilisateur
 
-3. Évaluation de la réponse de l’utilisateur (bonne / difficile / oubliée)
 
-4. Mise à jour la fiche selon l’algorithme SRS utilisé
-
-5. Planification de la prochaine révision
-
-Utilisation de l'algorithme SM-2 (Anki, SuperMemo)
-
-## A venir: amélioration de l'interface ergonomique
