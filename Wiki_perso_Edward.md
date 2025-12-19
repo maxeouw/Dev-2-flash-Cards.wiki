@@ -30,6 +30,8 @@ L'entiereté du code à été écrit suivant les carractéristiques de la progra
 
 <img width="746" height="528" alt="image" src="https://github.com/user-attachments/assets/90e271be-7506-4867-861e-59d0464e881e" />
 
+Ici nous avons la classe FormsManager qui gere les cards, celle-ci contient un constructeur __init__()
+
 Plusieurs facettes de la POO sont utilisées dans notre code:
 
 #### Héritage:
@@ -46,7 +48,7 @@ La classe FormsManager crée les fiches et les decks au sain de son constructeur
 
 <img width="704" height="332" alt="image" src="https://github.com/user-attachments/assets/4eb1e5a7-0118-409b-8edc-9d6ebef69fdc" />
 
-#### Encapsulation:
+
 
 ### 4. Séance 2 — @property
 
