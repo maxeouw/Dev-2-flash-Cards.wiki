@@ -138,9 +138,14 @@ Nous avons uniquement travaillé avec la branche main. Cela s'est bien déroulé
 
 ## Bonus
 
+### Github Project
+
 Nous avons utilisé github project pour répartir les taches en User Stories.
 
 [Lien du github project](https://github.com/users/maxeouw/projects/2)
 
+### Model View Controller (MVC)
+
+Notre application intégre bien les pratiques du MVC, notre logique métiers est placée dans un dossier core et séparée de l'interface utilisateur placée dans un dossier ui.
 
 
