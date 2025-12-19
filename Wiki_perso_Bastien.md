@@ -4,6 +4,11 @@
 Eloin Bastien
 
 ---
+### 1. Séance 1 — Cahier des charges
+Participation à la définition des besoins d'accessibilité...
+
+### 2. Séance 1 — UML
+Modélisation de AudioManager
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
@@ -34,10 +39,23 @@ Les décorateurs `@property` sont utilisés pour valider les valeurs avant de le
 [Lien vers le code](lien_github)
 
 ### 6. Séance 2 — Exception
-Création d'exceptions personnalisées `DatabaseError` et `AudioError`.
-Elles sont levées (`raise`) dans le backend en cas d'erreur technique et attrapées (`try/except`) dans l'interface.
-[Lien vers le commit](https://github.com/maxeouw/Dev-2-flash-Cards/compare/b4b0fa27a1bbd69f045408b3298ae27bf692382a...87a09ea54af8787c35d54011639cf88cf64fdaff)
-<img width="513" height="161" alt="image" src="https://github.com/user-attachments/assets/b1c8a636-720d-4e72-8063-55940d20b26a" />
+
+La gestion des exceptions est cruciale pour assurer la stabilité de l'application. Nous avons appliqué ici le principe de programmation par contrat.
+
+Dans la méthode `_speak_one_shot` présente dans `audio_manager.py`, nous avons défini un contrat pour l'exécution de la parole :
+
+* **PRE** : Le texte doit être une chaîne valide et le moteur audio doit être disponible (verrouillé par un `threading.Lock`).
+* **POST** : Le message est prononcé par le moteur TTS à la vitesse définie.
+* **RAISE** : Si le moteur audio rencontre une défaillance interne (ex: `RuntimeError`), une exception personnalisée `AudioSynthesisError` est levée.
+
+<img width="420" height="63" alt="image" src="https://github.com/user-attachments/assets/e1a72c25-8ae8-44a6-b987-f1faf3b7c2c4" />
+
+Concrètement, nous utilisons un bloc `try/except` pour encapsuler l'appel à la librairie `pyttsx3`. Si une erreur technique survient, elle est capturée et "transformée" en `AudioSynthesisError`. Cela permet aux couches supérieures de l'application de savoir qu'il y a eu un problème audio sans avoir à gérer les erreurs obscures de la librairie.
+
+
+<img width="420" height="63" alt="image" src="https://github.com/user-attachments/assets/8828f527-dd02-46b4-affa-93e5b62c40fe" />
+[Lien vers le commit](Insérer ton lien ici)
+
 
 ### 7. Séance 2 — Avancé
 1.  **Lambda** : Utilisées pour les bindings d'événements dynamiques dans `setup_full_accessibility`. [Lien](https://github.com/maxeouw/Dev-2-flash-Cards/compare/87a09ea54af8787c35d54011639cf88cf64fdaff...18bb4f34d683f219f49621f6dfba3929ea34e60b)
@@ -52,12 +70,24 @@ Elles sont levées (`raise`) dans le backend en cas d'erreur technique et attrap
 ### 8. Séance 3 — Spécifications et tests
 *   **Spécifications** : Rédigées en format PRE/POST pour les setters de `AudioManager`.
 *   **Tests Unitaires** : 10 tests exécutés avec succès (`unittest`) couvrant les cas nominaux et les erreurs.
-[Lien vers test_audio_manager.py](https://github.com/maxeouw/Dev-2-flash-Cards/compare/97911deba393a0adddb061ed8a6d83a7c553134f...ab03b4f5f0f93984e7b6d3dd422809f708672c42)
+[Lien vers fichier de test](https://github.com/maxeouw/Dev-2-flash-Cards/compare/97911deba393a0adddb061ed8a6d83a7c553134f...ab03b4f5f0f93984e7b6d3dd422809f708672c42)
+<img width="1004" height="97" alt="image" src="https://github.com/user-attachments/assets/e871b115-4d3e-4e03-a995-dfdd61da3c8b" />
 
+### 9. Séance 3 — Participation
 
-## Bonus
-Implémentation d'une base de données **SQLite** relationnelle au lieu de fichiers plats.
+J'ai pris en charge l'**accessibilité complète** de l'application à travers trois contributions principales :
 
+**AudioManager (Threading & Synchronisation)**
+J'ai conçu le module `AudioManager` qui gère la synthèse vocale sans bloquer l'interface. Implementation d'une architecture multi-threaded avec synchronisation (`threading.Lock`) et gestion d'une file d'attente d'ID de messages pour éviter que les messages audio ne se chevauchent. Encapsulation stricte des propriétés (`rate`, `actif`) avec validation.
+
+**Navigation Clavier**
+Implémentation d'une navigation complète au clavier pour tous les formulaires et listes :
+- Bindings clavier standardisés via `setup_full_accessibility()`
+- Navigation circulaire dans les Treeview avec flèches ↑↓
+- Annonce vocale au focus de chaque élément (accessibilité pour malvoyants)
+
+**Migration RAM → SQLite**
+Passage d'un stockage en RAM à une **base de données SQLite locale** avec schéma relationnel. Implémentation de la classe `StorageManager` pour la persistance des données (fiches, decks, relations).
 
 ### 4. Accessibilité et Déontologie
 
@@ -67,6 +97,12 @@ Amélioration de **l'accessibilité** de l'application :
 - Interface adaptée pour utilisateurs en situation de handicap (naviguer dans les menus via les touches directionnelles)
 
 [lien commit (simplement dans le menus principal)](https://github.com/maxeouw/Dev-2-flash-Cards/compare/b4b0fa27a1bbd69f045408b3298ae27bf692382a...87a09ea54af8787c35d54011639cf88cf64fdaff)
+
+[lien commit (ajouté l'accessibilité en mode révision)](https://github.com/maxeouw/Dev-2-flash-Cards/compare/87a09ea54af8787c35d54011639cf88cf64fdaff...18bb4f34d683f219f49621f6dfba3929ea34e60b)
+19f49621f6dfba3929ea34e60b)
+9621f6dfba3929ea34e60b)
+19f49621f6dfba3929ea34e60b)
+ds/compare/b4b0fa27a1bbd69f045408b3298ae27bf692382a...87a09ea54af8787c35d54011639cf88cf64fdaff)
 
 [lien commit (ajouté l'accessibilité en mode révision)](https://github.com/maxeouw/Dev-2-flash-Cards/compare/87a09ea54af8787c35d54011639cf88cf64fdaff...18bb4f34d683f219f49621f6dfba3929ea34e60b)
 19f49621f6dfba3929ea34e60b)
