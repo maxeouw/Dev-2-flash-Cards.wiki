@@ -40,20 +40,23 @@ L'ensemble du code a été conçu en respectant les principes de la programmatio
 
 - L'héritage est un mécanisme qui permet de créer des nouvelles classes basées sur les anciennes, favorisant la réutilisation du code. 
 
-Dans notre application, toutes les pages de l'interface graphique héritent de la classe ttk.Frame. Sur le screen, la classe AddFormPage, que l'on peut retrouver dans le fichier add_form_page.py, hérite de ttk.Frame, ce qui lui permet de se comporter comme un conteneur graphique standard tout en ajoutant ses propres spécificités.
+Dans notre application, toutes les pages de l'interface graphique héritent de la classe ttk.Frame. Sur le screen, la classe FichesViewPage, que l'on peut retrouver dans le fichier Fiches_view.py, hérite de ttk.Frame, ce qui lui permet de se comporter comme un conteneur graphique standard tout en ajoutant ses propres spécificités.
 
-<img width="666" height="110" alt="image" src="https://github.com/user-attachments/assets/925582b0-0dc5-462a-a0b5-08f035bfbcd1" />
+<img width="690" height="86" alt="image" src="https://github.com/user-attachments/assets/1b3d6e3b-05e4-4b38-b91a-fd494ba679a7" />
 
 L'appel super().__init__(parent) permet d'initialiser la classe mère (ttk.Frame) avant d'ajouter les onglets spécifiques à la page d'ajout.
+
+lien commit : https://github.com/maxeouw/Dev-2-flash-Cards/commit/5a496386158c005306904808ec1c5112e5e720c9
 
 #### Agrégation:
 
 - L'agrégation est le fait qu'une classe en utilise une autre sans que le cycle de vie de ces deux classes soit lié.
 
-On peut voir que la classe FormsManager gère les listes de fiches et de decks. Même si FormsManager manipule ces objets, leur cycle de vie n'est pas lié et les listes et decks sont des entités indépendantes qui peuvent exister en dehors du gestionnaire, notamment dans la base de données.
+Un exemple probant se trouve dans la classe EditFormPage, que l'on peut trouver fichier edit_format_page.py. Cette classe a besoin de FormsManager pour effectuer des modifications sur les fiches, mais elle ne le crée pas elle-même. Le gestionnaire lui est "injecté" via le constructeur.
 
-<img width="786" height="357" alt="image" src="https://github.com/user-attachments/assets/59cfd741-a50e-4d55-939e-87d825c43f17" />
+<img width="643" height="106" alt="image" src="https://github.com/user-attachments/assets/643b274b-7f08-431a-9daa-9802243f9ec2" />
 
+lien commit : https://github.com/maxeouw/Dev-2-flash-Cards/commit/e60f6f39f9a89742bcd3c3c5e57d98385a227d19
 
 #### Encapsulation:
 
@@ -62,6 +65,8 @@ On peut voir que la classe FormsManager gère les listes de fiches et de decks. 
 <img width="924" height="683" alt="image" src="https://github.com/user-attachments/assets/3520d4b9-2ed5-48a1-b023-6553dc0dd0be" />
 
 Dans la classe Form, que l'on peut trouver dans le fichier models.py, nous utilisons des propriétés (@property) pour contrôler l'accès à certaines données. Par exemple, l'attribut `reponse` est une propriété qui permet de maintenir la compatibilité avec l'ancien code qui s'attendait à une chaîne unique, alors que nous stockons désormais une liste de réponses.
+
+lien commit : https://github.com/maxeouw/Dev-2-flash-Cards/commit/de106116d97165d053576a132700d3871095921f
 
 ### 4. Séance 2 — @property
 
@@ -73,15 +78,20 @@ Dans la classe `Form` que l'on trouve dans le fichier models.py, nous avons util
 
 Grâce à cela, on peut écrire `ma_fiche.reponse` = "Bruxelles" et le setter transformera automatiquement cette valeur en ["Bruxelles"] pour la stocker dans l'attribut réel `self.reponses`.
 
+lien commit : https://github.com/maxeouw/Dev-2-flash-Cards/commit/de106116d97165d053576a132700d3871095921f
+
+
 ### 5. Séance 2 — Containers
 
 - Les containers sont des structures de données permettant de stocker et d'organiser plusieurs objets.
 
-Dans la méthode `load_all_decks` de la classe `StorageManager` que l'on peut trouver dans le fichier storage.py, nous utilisons une liste pour collecter les objets Deck au fur et à mesure que nous les reconstruisons depuis la base de données
+Dans la classe `RevisionSessionPage` que l'on peut trouver dans le fichier `revision_session_page.py`, nous initialisons un conteneur vide `self.fiches` dans le constructeur. Ce conteneur sera par la suite rempli avec les objets `Form` à réviser, permettant de naviguer facilement d'une fiche à une autre grâce à un index (nommé `current_index`)
 
-<img width="1105" height="622" alt="image" src="https://github.com/user-attachments/assets/77b608ab-19a2-4d96-b64b-5edf32ee097a" />
+<img width="908" height="286" alt="image" src="https://github.com/user-attachments/assets/39cba0f3-df80-4dba-a3c4-9767feb0c869" />
 
-La liste `decks[]` sert de conteneur temporaire pour transmettre tous les objets du gestionnaire de stockage vers le gestionnaire de formulaires.
+La liste `self.fiches = []` sert de conteneur temporaire pour manipuler l'ensemble de la session de révision comme une séquence ordonnée.
+
+lien commit : https://github.com/maxeouw/Dev-2-flash-Cards/commit/de106116d97165d053576a132700d3871095921f
 
 ### 6. Séance 2 — Exception
 
