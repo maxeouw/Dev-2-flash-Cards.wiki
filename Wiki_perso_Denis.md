@@ -40,6 +40,8 @@ Modélisation de la partie “statistiques de révision” :
 
 ## 3. Séance 2 — Base OO
 
+Source du commit : https://github.com/maxeouw/Dev-2-flash-Cards/commit/8c917cabaa1882829de69c8584b2004c3eb1b620
+
 ### Principes orientés-objet : définir, instancier et utiliser.
 
 1. Création et utilisation d’une nouvelle classe pour l’interface :
@@ -181,6 +183,8 @@ Propriété calculée (Stats.fail_rate) comme fonctionnalité Python avancée po
 * appelle get_last_stats_for_deck avec un deck_id inexistant,
 
 * vérifie que StatsNotFoundError est levée (with self.assertRaises(...))
+
+source:https://github.com/maxeouw/Dev-2-flash-Cards/commit/24def43a44d4e8993029d6a3f261fd101a95073d
 
 Exemple : 
 <img width="933" height="186" alt="image" src="https://github.com/user-attachments/assets/38e7567a-c9f0-42e0-b4c5-da3394b4c21c" />
