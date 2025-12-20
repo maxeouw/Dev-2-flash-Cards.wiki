@@ -171,7 +171,7 @@ J'ai également contribué à la fiabilisation du code en mettant en place des t
 
 <img width="1025" height="65" alt="image" src="https://github.com/user-attachments/assets/ee0c8020-b146-4d9f-93a4-188b759e079b" />
 
-J'ai au total 9 commits au moment ou j'écris ce wiki (vendredi 19/12/2025) mais cela va changer car je vais participer à la finalisation du projet.
+J'ai au total 13 commits.
 Ces commits on tous été fait sur la branche `main`.
 
 ## Bonus
