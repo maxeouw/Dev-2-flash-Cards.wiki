@@ -21,6 +21,7 @@ FlashCard est une application d'aide à la mémorisation de fiches de révision.
 
 ## 4. Contraintes techniques
 
+(Voir cahier des charges)
 
 ## 5. Schéma/Architecture
 
