@@ -1,7 +1,12 @@
 # Titre du projet
 
 ## 1. Introduction
-Décrire brièvement le but du projet, son contexte et ses objectifs.
+FlashCard est une application d'aide à la mémorisation de fiches de révision. Elle comprends les fonctionnalités suivantes:
+- Création, modification et sauvegarde de "cartes" sous format question-réponse.
+- Création, modification et sauvegarde de "decks" afin de pouvoir répartir les cartes par thémes
+- Révision des cartes par deck ou par toutes les cards en une fois
+- Visualisation de la liste de cards et des decks
+- Statistiques et historique des révision pour le suivi de la connaissance.
 
 ## 2. Équipe
 * Eloin Bastien -développeur
@@ -12,40 +17,28 @@ Décrire brièvement le but du projet, son contexte et ses objectifs.
 
 ## 3. Cahier des charges
 
-#### Fonctionnalités principales  
+(Voir page cahier des charges)
 
-* Créer une liste de questions  
-* Ajouter/supprimer des questions à une liste  
-* Réviser une liste de manière interactive
-* Afficher des statistiques
-* Avoir un algorithme de répétition espacée pour optimiser la mémorisation ainsi qu'un algorithme qui permet d'avoir plus souvent les cartes que l'on ne connait pas.
-* Possibilité d'ajouter un support multimédia pour les cartes  
-
-
-#### Fonctionnalités secondaires  
-
-* Personnaliser l'apparence des cartes  
-* Notifications de rappel pour réviser  
-* Différentes manières de réviser (qcm,...) 
-* Mode sombre  
- 
 ## 4. Contraintes techniques
 
 
 ## 5. Schéma/Architecture
-Ajouter ici des diagrammes, schémas ou explications de l’architecture.
+
+Arborescence du projet:
 
 ## 6. Données (structure, exemples)
-Préciser le type de données utilisées, leur format, des exemples.
+
+Les cards et decks sont stockées sous forme de liste dans une base de donnée locale.
 
 ## 7. Planning
-- Semaine 1 : ...
-- Semaine 2 : ...
+- Semaine 1 : Cahier des charges, UML et MVP
+- Semaine 2 : Avancements techniques
+- Semaine 3 : GUI, fichiers, testing, git, orga
+- Semaine 4 : Projet global
 
 ## 8. Répartition des tâches
-| Tâche              | Responsable   | Deadline |
-|--------------------|---------------|----------|
-| ...                | ...           | ...      |
+
+Nous avons fait usage de [github Projects](url) pour la repartition des taches
 
 ## 9. Ressources utilisées / Documentation
 Référencer les liens, docs, tutos utiles.
