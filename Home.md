@@ -38,7 +38,7 @@ Les cards et decks sont stockées sous forme de liste dans une base de donnée l
 
 ## 8. Répartition des tâches
 
-Nous avons fait usage de [github Projects](url) pour la repartition des taches
+Nous avons fait usage de [github Projects](https://github.com/users/maxeouw/projects/2) pour la repartition des taches
 
 ## 9. Ressources utilisées / Documentation
 Référencer les liens, docs, tutos utiles.
